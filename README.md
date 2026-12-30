@@ -67,3 +67,12 @@ python3 -m unittest discover -s tests -v
 ```
 
 自动化测试使用合成响应与临时文件，不需要凭据或联网。实际平台可能改变反爬、Cookie、分享跳转和解析规则，具体首版实测结果见 [references/validation.md](references/validation.md)。
+
+问题反馈：[wsygxb@qq.com](mailto:wsygxb@qq.com)
+
+<details>
+<summary>微信</summary>
+
+<img src="docs/contact/wechat-feedback.jpg" width="240" alt="微信二维码">
+
+</details>
