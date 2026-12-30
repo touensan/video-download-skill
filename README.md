@@ -1,7 +1,5 @@
 # 视频解析下载 Skill
 
-**[夸克网盘离线下载](https://pan.quark.cn/s/705a13e91ae6)**　下载源码 ZIP 后解压，保留完整目录结构。 文件夹内附版本和 SHA-256 校验值。
-
 从域动工坊的视频工具提炼的独立 AI Agent Skill，**MIT 开源**。支持抖音、哔哩哔哩、小红书和快手的公开单视频：解析分享文本、提取文案、下载 MP4，并返回本地文件、字节数和 SHA-256。
 
 不需要域动工坊账号、Go 后端、数据库或本项目的生产配置。只开源视频解析下载；其他工具不在此仓库。
@@ -18,6 +16,8 @@ python3 -m pip install -U yt-dlp
 cd ~/.codex/skills/video-download
 python3 scripts/video.py doctor
 ```
+
+如果在中国大陆访问 GitHub 时下载缓慢或连接不稳定，可改用[夸克网盘备用下载](https://pan.quark.cn/s/705a13e91ae6)。解压到对应目录后，跳过 `git clone` 这一步。
 
 其他支持 `SKILL.md` 的 Agent 可直接使用这个目录。已有同名目录时先检查其内容，不要覆盖。
 
